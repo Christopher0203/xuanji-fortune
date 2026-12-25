@@ -1,5 +1,9 @@
 # 玄机命理 · 象数图书
 
+## 在线体验
+
+**手机、电脑直接打开：** https://christopher0203.github.io/xuanji-fortune/
+
 一个纯前端的传统文化命理小应用：输入出生信息排四柱八字、看五行喜用与大运流年，也可以用心中之数起一卦问事。
 
 ## 功能
@@ -10,16 +14,14 @@
 
 ## 使用
 
-直接用浏览器打开 `index.html` 即可。
+**在线使用：** https://christopher0203.github.io/xuanji-fortune/
 
-也可以起一个本地静态服务器：
+也可以下载后用浏览器打开 index.html，或起一个本地静态服务器：
 
 ```bash
 python3 -m http.server 8000
 # 打开 http://localhost:8000
 ```
-
-部署到 GitHub Pages 时，把本仓库的 `index.html` 作为首页即可。
 
 ## 目录
 
