@@ -262,6 +262,60 @@ textarea.input{min-height:92px;resize:vertical;line-height:1.65}
 .verdict p{margin:0 0 8px;font-size:14.5px;color:var(--ink2)}
 .verdict p:last-child{margin-bottom:0}
 
+.pillar .hid-list{display:flex;flex-direction:column;gap:3px;margin-top:7px;width:100%}
+.pillar .hid{display:flex;align-items:center;justify-content:center;gap:3px;font-size:10.5px;color:var(--ink2);line-height:1.45}
+.pillar .hid b{font-weight:700}
+.pillar .hid small{font-size:9px;color:var(--ink3)}
+.pillar .nayin{font-size:10.5px;color:var(--ink3);margin-top:5px}
+
+.el-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px}
+.el-cell{padding:14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+.el-cell-head{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink3)}
+.el-cell-head b{font-family:var(--serif);font-size:20px}
+.el-cell-head .val{margin-left:auto;font-variant-numeric:tabular-nums}
+.el-role{font-size:12.5px;color:var(--ink2);margin-top:2px;font-weight:600}
+.el-cell p{margin:6px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.65}
+.el-tag{font-size:11px;padding:1px 7px;border-radius:999px;background:rgba(181,133,58,.15);color:#6b4a18;white-space:nowrap}
+.el-tag.good{background:rgba(46,107,94,.14);color:#22554a}
+.el-tag.bad{background:rgba(168,50,42,.1);color:#8f2a23}
+
+.note-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.note-box{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+.note-box h4{margin:0 0 8px;font-family:var(--serif);font-size:15px;letter-spacing:1px}
+.note-box ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2);line-height:1.7}
+.note-box li{margin-bottom:4px}
+
+.hex-detail{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line);margin-top:10px}
+.hex-detail h4{margin:0 0 6px;font-family:var(--serif);font-size:16px;letter-spacing:1px}
+.hex-detail p{margin:0 0 6px;font-size:13.5px;color:var(--ink2);line-height:1.75}
+.hex-detail p:last-child{margin-bottom:0}
+.hex-stage{display:flex;flex-direction:column;gap:0;margin-top:4px}
+
+.dayun-list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.dy-item{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+.dy-item.now{border-color:rgba(168,50,42,.38);background:linear-gradient(180deg,rgba(168,50,42,.07),rgba(255,255,255,.65))}
+.dy-item .dy-meta{display:flex;flex-direction:column;gap:3px}
+.dy-item .dy-age{font-size:12px;color:var(--ink3)}
+.dy-item .dy-gz{font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:1px}
+.dy-item .dy-god{font-size:12px;color:var(--ink2)}
+.dy-item p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.7}
+
+.future-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.future{padding:14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+.future .f-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.future .f-year{font-family:var(--serif);font-size:19px;font-weight:700}
+.future .f-gz{font-size:12.5px;color:var(--ink3)}
+.future p{margin:8px 0 0;font-size:13px;color:var(--ink2);line-height:1.65}
+
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tip-card{padding:14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+.tip-card h4{margin:0 0 4px;font-size:13px;color:var(--ink3);font-weight:600;letter-spacing:1px}
+.tip-card p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+.steps-list{margin:10px 0 0;padding-left:20px;font-size:14px;color:var(--ink2);line-height:1.8}
+.steps-list li{margin-bottom:6px}
+.para{font-size:14.5px;color:var(--ink2);line-height:1.78;margin:0 0 10px}
+
 footer{text-align:center;color:var(--ink3);font-size:12px;padding:34px 10px 0;letter-spacing:1px}
 
 /* Responsive */
@@ -272,6 +326,7 @@ footer{text-align:center;color:var(--ink3);font-size:12px;padding:34px 10px 0;le
   .two-col{grid-template-columns:1fr}
   .advice-grid{grid-template-columns:1fr}
   .ask-form{grid-template-columns:1fr}
+  .note-list,.future-grid,.tips-grid{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .wrap{padding:0 12px 54px}
@@ -292,10 +347,12 @@ footer{text-align:center;color:var(--ink3);font-size:12px;padding:34px 10px 0;le
   .input{padding:11px 12px;font-size:16px}
   .form-foot{align-items:stretch}
   .btn-primary{width:100%;padding:15px 20px}
-  .pillars{gap:6px}
-  .pillar{padding:12px 2px 10px;border-radius:12px}
+  .pillars{grid-template-columns:repeat(2,1fr);gap:8px}
+  .pillar{padding:12px 6px 10px;border-radius:12px}
   .pillar .gz{font-size:25px;letter-spacing:0}
   .pillar .tag{font-size:10.5px;padding:1px 6px}
+  .pillar .hid{font-size:10px}
+  .dy-item{grid-template-columns:1fr;gap:6px}
   .pillar .day-badge{display:none}
   .hex-grid{grid-template-columns:1fr;gap:10px}
   .hex-card{flex-direction:row;flex-wrap:wrap;align-items:center;text-align:left;gap:4px 14px;padding:14px}
@@ -537,6 +594,61 @@ const HEX = [
   {n:62,name:'小过',full:'雷山小过',ci:'亨，利贞，可小事，不可大事。',xiang:'小有过越，宜行小事，不宜大有作为。'},
   {n:63,name:'既济',full:'水火既济',ci:'亨小，利贞。初吉终乱。',xiang:'事已初成，守成不易，宜思患预防。'},
   {n:64,name:'未济',full:'火水未济',ci:'亨。小狐汔济，濡其尾，无攸利。',xiang:'事未完成，继续努力，行百里者半九十。'}
+];
+
+const NAYIN = ['海中金','炉中火','大林木','路旁土','剑锋金','山头火','涧下水','城头土','白蜡金','杨柳木','泉中水','屋上土','霹雳火','松柏木','长流水','沙中金','山下火','平地木','壁上土','金箔金','覆灯火','天河水','大驿土','钗钏金','桑柘木','大溪水','沙中土','天上火','石榴木','大海水'];
+const NATURE2TRI = {'天':'乾','泽':'兑','火':'离','雷':'震','风':'巽','水':'坎','山':'艮','地':'坤'};
+const BRANCH_SEASON = {
+  '寅':['春','木'],'卯':['春','木'],'辰':['春','土'],
+  '巳':['夏','火'],'午':['夏','火'],'未':['夏','土'],
+  '申':['秋','金'],'酉':['秋','金'],'戌':['秋','土'],
+  '亥':['冬','水'],'子':['冬','水'],'丑':['冬','土']
+};
+const ELEMENT_EXTRA = {
+  木:{num:'3、8',taste:'酸',virtue:'仁',habit:'早睡早起，多做拉伸、散步与户外活动，让情绪有出口',food:'绿叶蔬菜、芽菜、豆类，酸味适量',avoid:'久坐不动、长期压抑情绪'},
+  火:{num:'2、7',taste:'苦',virtue:'礼',habit:'多晒早晨的太阳，保持适度运动，午后留一点休息时间',food:'红豆、红枣、番茄，苦味少量',avoid:'熬夜透支、情绪大起大落'},
+  土:{num:'5、10',taste:'甘',virtue:'信',habit:'三餐定时，饭后慢走，减少无谓思虑，做事留缓冲',food:'小米、南瓜、山药、莲子',avoid:'暴饮暴食、久坐思虑过度'},
+  金:{num:'4、9',taste:'辛',virtue:'义',habit:'坚持有氧运动与深呼吸，保持作息规律，环境常通风',food:'白萝卜、梨、百合、银耳',avoid:'熬夜、辛辣过度、长期处于闷热环境'},
+  水:{num:'1、6',taste:'咸',virtue:'智',habit:'保证充足睡眠，注意腰肾与脚部保暖，少熬夜',food:'黑豆、黑芝麻、海带、核桃',avoid:'过度透支精力、长时间憋尿与受寒'}
+};
+const ROLE_DESC = {
+  比劫:'代表自我、同辈、合作与竞争，是行动力和独立性的来源。',
+  印星:'代表学习、长辈、贵人与内在安全感，是滋养和支持的力量。',
+  食伤:'代表表达、才华、创造与输出，是把想法变成成果的通道。',
+  财星:'代表财富、资源、经营与务实，也关联父亲与伴侣关系。',
+  官杀:'代表事业、规则、责任、压力与名分，是自我约束和成就的推力。'
+};
+const GOD_PERSONA = {
+  '比肩':{trait:'独立、自尊、行动力强，重朋友与公平',strength:'有主见、扛得住事，适合自己主导项目',blind:'容易固执、不愿求助，合作时易争主导',growth:'学会听取不同意见，把“我自己来”换成“我们一起做”'},
+  '劫财':{trait:'社交广、反应快、敢争取，重义气',strength:'人脉开拓强，关键时刻敢冲',blind:'花钱与决策易冲动，防朋友间财务纠缠',growth:'大额支出与合伙先立规则，给自己留冷静期'},
+  '食神':{trait:'温和、有才华、懂享受，表达自然',strength:'学习与创作力强，人缘好，适合技术、艺术、内容',blind:'容易安逸拖延，目标感需加强',growth:'把兴趣落成固定计划，小步持续输出'},
+  '伤官':{trait:'聪明、敏锐、有创意，不喜束缚',strength:'突破力强，适合创新、表达、专业技术',blind:'言语锋芒易伤人，与权威易冲突',growth:'表达观点前先肯定对方，把锋芒用在解决问题上'},
+  '偏财':{trait:'大方、灵活、机会嗅觉灵，社交能量强',strength:'善于抓机会，适合市场、销售、投资与副业',blind:'财来财去，易被短期利益带偏',growth:'设好止损与预算，区分机会与诱惑'},
+  '正财':{trait:'务实、稳重、重承诺，懂得经营',strength:'执行力与积累力强，适合稳健理财与长期事业',blind:'过于保守或计较得失，容易忽略生活情趣',growth:'在稳健基础上留一点尝试空间，定期复盘目标'},
+  '七杀':{trait:'果断、抗压强、有魄力，不怕挑战',strength:'能打硬仗，适合竞争、管理、创业与高压行业',blind:'压力大易急躁，树敌或透支健康',growth:'先稳住情绪再决策，学会授权与求助'},
+  '正官':{trait:'自律、负责、讲规则，重声誉',strength:'适合体制、管理、专业认证与需要信任的岗位',blind:'顾虑多、怕出错，容易被评价体系绑住',growth:'在规则内主动表达，允许自己有试错空间'},
+  '偏印':{trait:'直觉强、思维独特，喜钻研冷门与深度知识',strength:'洞察力与专业深度好，适合研究、策划、技术',blind:'多思多疑、行动偏慢，易独来独往',growth:'给想法设截止时间，多与现实案例对照'},
+  '正印':{trait:'善良、包容、重学习与名誉，贵人运较好',strength:'学习力强，易得长辈与平台支持',blind:'依赖心或想太多，行动力被舒适区拖慢',growth:'把平台资源转化为自己的作品，主动迈出第一步'}
+};
+const PATTERN_DESC = {
+  '正官格':'月令正官当令，重规则、责任与名誉，做事讲章法，适合在制度与专业体系中稳步上升；要注意别把“不能出错”变成过度紧绷。',
+  '七杀格':'月令七杀当令，抗压与行动力突出，敢接难题、能在竞争中成长；关键是学会管理压力与情绪，避免硬碰硬。',
+  '正财格':'月令正财当令，务实、重结果、会经营，对家庭与财务有责任感；要防止过于保守或把价值只放在得失上。',
+  '偏财格':'月令偏财当令，嗅觉灵、人脉广、机会多，善用资源撬动局面；要建立边界和预算，防财来财去。',
+  '食神格':'月令食神当令，温和有才华，重视生活品质与专业输出；适合靠手艺、内容、技术积累口碑，忌安逸拖延。',
+  '伤官格':'月令伤官当令，聪明敏锐、创意足，不喜被束缚；适合创新与表达型工作，但要把锋芒转成作品与方案。',
+  '正印格':'月令正印当令，重学习、修养与名誉，易得长辈与平台照顾；要把资源转化为行动，避免想得多做得少。',
+  '偏印格':'月令偏印当令，直觉与钻研力强，适合小众、技术、研究类方向；注意减少多疑与内耗，多接地气。',
+  '建禄格':'月令与日主同气，自主性与执行力强，靠自身努力立身；适合独立发展，但合作时要照顾他人节奏。',
+  '阳刃格':'月令劫财当令，气势足、行动猛、竞争心强；适合开拓与挑战，关键在收住锋芒、管理冲动和破财风险。'
+};
+const POSITION_MEANING = [
+  '初爻：事情仍在萌芽阶段，宜潜藏蓄力、先把基础打稳，不宜急着公开或下最终结论。',
+  '二爻：事情进入内部酝酿，多与身边人、团队或家庭相关，宜居中协调、把关系理顺。',
+  '三爻：处在内外交接处，进退容易反复，常是关键的取舍点，宜审慎评估再跨出一步。',
+  '四爻：由内向外走，接近关键人物或外部环境，宜主动沟通，同时守住分寸与底线。',
+  '五爻：进入核心位置，容易得到关注或主导权，宜守正担责，把握节奏但别独断。',
+  '上爻：事情发展到极处，物极必反，宜见好就收、转换思路，或为下一阶段做准备。'
 ];
 
 /* ============ 历法与干支 ============ */
@@ -784,14 +896,104 @@ function personalityText(ch){
   const elChar = {木:'仁厚与生长',火:'礼与热情',土:'信与厚重',金:'义与决断',水:'智与灵动'}[el];
   const p1 = '日主为' + ds + el + '，' + STEM_TRAIT[ds] + '五行属' + el + '，天性重' + elChar + '。';
   const p2 = ch.strong
-    ? '日主偏强，主见足、抗压力好，做事有主见，适合主动开拓；行运喜' + ch.fav.join('、') + '来疏通发挥，忌' + ch.unfav.join('、') + '过旺而失衡。'
-    : '日主偏弱，心思细腻、重感受，做事讲分寸，宜借力贵人与团队；行运喜' + ch.fav.join('、') + '生扶，忌' + ch.unfav.join('、') + '耗泄。';
+    ? '从月令、地支藏干与天干帮扶综合来看，你的日主偏强，主见足、抗压力好，做事有主见，适合主动开拓；行运喜' + ch.fav.join('、') + '来疏通发挥，忌' + ch.unfav.join('、') + '过旺而失衡。'
+    : '从月令、地支藏干与天干帮扶综合来看，你的日主偏弱，心思细腻、重感受，做事讲分寸，宜借力贵人与团队；行运喜' + ch.fav.join('、') + '生扶，忌' + ch.unfav.join('、') + '耗泄。';
   const entries = EL_ORDER.map(e=>({e,v:ch.elScore[e]}));
   entries.sort((a,b)=>b.v-a.v);
   const most = entries[0].e, least = entries[4].e;
   const p3 = '命局五行以' + most + '最旺，' + least + '偏弱；日常可多亲近' + ch.fav.map(e=>EL_INFO[e].color+'色').join('与') + '，方位取' + ch.fav.map(e=>EL_INFO[e].dir).join('、') + '，以作调和。';
-  return [p1,p2,p3];
+  const pat = patternOf(ch);
+  const p4 = '月令为' + BRANCHES[ch.monthBranch] + '月，本气透出「' + pat.god + '」，命局成「' + pat.name + '」倾向。' + pat.desc;
+  const stats = dayGodStats(ch);
+  const top = stats.sorted.slice(0,2);
+  const p5 = '十神分布中，' + top.map(([g,v])=>g+'（'+v.toFixed(1)+'）').join('、') + '相对突出：' + top.map(([g])=>GOD_PERSONA[g].trait).join('；') + '。这些特质会成为你做事时的默认反应，了解它，就能在关键时刻多做一次选择。';
+  const seasonMeta = BRANCH_SEASON[BRANCHES[ch.monthBranch]];
+  const p6 = '你生于' + seasonMeta[0] + '季' + BRANCHES[ch.monthBranch] + '月（月令属' + seasonMeta[1] + '），' + ch.dayEl + '气在当令中处「' + seasonState(ch.dayEl, ch.monthBranch) + '」之地。' + (seasonState(ch.dayEl, ch.monthBranch)==='旺'||seasonState(ch.dayEl, ch.monthBranch)==='相' ? '先天底气较足，遇事不妨多相信自己一次。' : '先天需要更多滋养与支持，选对环境、伙伴和节奏，比一味硬撑更重要。');
+  return [p1,p2,p3,p4,p5,p6];
 }
+function dayGodStats(ch){
+  const counts={}; Object.keys(GOD_PERSONA).forEach(k=>counts[k]=0);
+  ch.pillars.forEach((p,i)=>{
+    if(i!==2) counts[tenGod(ch.dayStem,p.stem)] += 1;
+    HIDDEN[BRANCHES[p.branch]].forEach((h,j)=>{ counts[tenGod(ch.dayStem,STEMS.indexOf(h))] += j===0?1.2:(j===1?0.5:0.25); });
+  });
+  const sorted=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  return {counts,sorted};
+}
+function patternOf(ch){
+  const mp=ch.pillars[1];
+  const mainStem=STEMS.indexOf(HIDDEN[BRANCHES[mp.branch]][0]);
+  const god=tenGod(ch.dayStem,mainStem);
+  let key=god, name=god+'格';
+  if(god==='比肩'){key='建禄'; name='建禄格';}
+  else if(god==='劫财'){key='阳刃'; name='月刃格';}
+  return {god,key,name,desc:PATTERN_DESC[key]||''};
+}
+function seasonState(el, monthBranch){
+  const meta = BRANCH_SEASON[BRANCHES[monthBranch]];
+  const sEl = meta[1];
+  if(el===sEl) return '旺';
+  if(GEN[sEl]===el) return '相';
+  if(GEN[el]===sEl) return '休';
+  if(CTRL[sEl]===el) return '死';
+  return '囚';
+}
+function personalityLists(ch){
+  const stats=dayGodStats(ch);
+  const top=stats.sorted[0][0];
+  const gp=GOD_PERSONA[top];
+  const least=EL_ORDER.slice().sort((a,b)=>ch.elScore[a]-ch.elScore[b])[0];
+  const strengths=[
+    gp.strength+'。',
+    ch.strong?'日主有根有气，遇事能扛、有持续投入的耐力。':'心思细、感受力强，善于理解他人与察觉细节。',
+    '五行'+(ch.fav[0])+'为喜用，按'+EL_INFO[ch.fav[0]].ind.split('、').slice(0,2).join('、')+'等方向发挥，更容易把优势变成成果。'
+  ];
+  const blindspots=[
+    gp.blind+'。',
+    ch.strong?'主见强时容易忽略别人的节奏，沟通里多问一句会省很多力。':'容易先照顾别人或反复权衡，把自己的需求往后放。',
+    '五行'+least+'偏弱，相关领域的能量需要主动补足，不宜长期硬撑。'
+  ];
+  const growth=[
+    gp.growth+'。',
+    '把喜用五行变成日常习惯：多亲近'+ch.fav.map(e=>EL_INFO[e].color+'色').join('、')+'，常去'+ch.fav.map(e=>EL_INFO[e].dir).join('、')+'方向活动。',
+    '每到大运、流年转换时，给自己留一段复盘期，先看趋势再决定加码还是收缩。'
+  ];
+  return {strengths,blindspots,growth,top};
+}
+function elementTableHTML(ch){
+  const total=EL_ORDER.reduce((s,e)=>s+ch.elScore[e],0)||1;
+  return '<div class="el-grid">'+EL_ORDER.map(e=>{
+    const pct=Math.round(ch.elScore[e]/total*1000)/10;
+    const role=REL_BASE[relOf(e,ch.dayEl)];
+    const state=seasonState(e,ch.monthBranch);
+    const fav=ch.fav.includes(e), unfav=ch.unfav.includes(e);
+    const extra=ELEMENT_EXTRA[e];
+    return '<div class="el-cell">' +
+      '<div class="el-cell-head"><b class="ch-'+e+'">'+e+'</b><span class="el-tag'+(fav?' good':unfav?' bad':'')+'">'+(fav?'喜用':unfav?'忌神':'中性')+'</span><span class="val">'+pct+'%</span></div>' +
+      '<div class="el-role">'+role+' · 月令处「'+state+'」</div>' +
+      '<p>'+ROLE_DESC[role]+'</p>' +
+      '<p><b>调养：</b>'+extra.habit+'；食物可选'+extra.food+'。</p>' +
+    '</div>';
+  }).join('')+'</div>';
+}
+function luckyHTML(ch){
+  const fav=ch.fav;
+  const colors=fav.map(e=>EL_INFO[e].color+'色').join('、');
+  const dirs=fav.map(e=>EL_INFO[e].dir).join('、');
+  const nums=fav.map(e=>ELEMENT_EXTRA[e].num).join('、');
+  const inds=fav.map(e=>EL_INFO[e].ind).join('；');
+  const foods=fav.map(e=>ELEMENT_EXTRA[e].food).join('；');
+  const habits=fav.map(e=>ELEMENT_EXTRA[e].habit).join('；');
+  return '<div class="tips-grid">' +
+    '<div class="tip-card"><h4>颜色与方位</h4><p>日常穿搭、家居点缀可多用'+colors+'；办公或居住空间可多利用'+dirs+'方位，或常往这些方向走动。</p></div>' +
+    '<div class="tip-card"><h4>幸运数字</h4><p>喜用五行对应数字：'+nums+'。可用于选座位、手机尾号、重要日期等小选择，图个顺心即可。</p></div>' +
+    '<div class="tip-card"><h4>适合行业</h4><p>'+inds+'。不必完全转行，可在现有工作中多承担与这些方向相关的任务。</p></div>' +
+    '<div class="tip-card"><h4>饮食调养</h4><p>'+foods+'。均衡为先，若有慢性病或过敏，请以医生建议为准。</p></div>' +
+    '<div class="tip-card"><h4>作息与运动</h4><p>'+habits+'。把一两项能坚持的小习惯做好，比短期猛补更有效。</p></div>' +
+    '<div class="tip-card"><h4>心态提醒</h4><p>忌神'+ch.unfav.join('、')+'旺时，容易在'+ch.unfav.map(e=>({木:'情绪压抑',火:'急躁冲动',土:'思虑过度',金:'过度较真',水:'精力透支'}[e])).join('、')+'上出问题，提前给自己设一个“暂停键”。</p></div>' +
+  '</div>';
+}
+
 const CHONG = {'子':'午','午':'子','丑':'未','未':'丑','寅':'申','申':'寅','卯':'酉','酉':'卯','辰':'戌','戌':'辰','巳':'亥','亥':'巳'};
 const LIUHE = {'子':'丑','丑':'子','寅':'亥','亥':'寅','卯':'戌','戌':'卯','辰':'酉','酉':'辰','巳':'申','申':'巳','午':'未','未':'午'};
 const HAI = {'子':'未','未':'子','丑':'午','午':'丑','寅':'巳','巳':'寅','卯':'辰','辰':'卯','申':'亥','亥':'申','酉':'戌','戌':'酉'};
@@ -809,8 +1011,10 @@ function yearAnalysis(ch, year, targetYear, currentYear){
   const gt = GOD_TRAITS[god];
   let score = 52 + gt.mod;
   const stemEl = STEM_EL[st], brEl = BRANCH_EL[br];
-  if(ch.fav.includes(stemEl)) score+=4; if(ch.unfav.includes(stemEl)) score-=4;
-  if(ch.fav.includes(brEl)) score+=5; if(ch.unfav.includes(brEl)) score-=5;
+  const stemGood=ch.fav.includes(stemEl), stemBad=ch.unfav.includes(stemEl);
+  const brGood=ch.fav.includes(brEl), brBad=ch.unfav.includes(brEl);
+  if(stemGood) score+=4; if(stemBad) score-=4;
+  if(brGood) score+=5; if(brBad) score-=5;
 
   const age = targetYear - ch.birthDate.getFullYear();
   let dy = null;
@@ -825,42 +1029,116 @@ function yearAnalysis(ch, year, targetYear, currentYear){
   let relationNote = '';
   if(LIUHE[BRANCHES[ch.dayBranch]]===BRANCHES[br]){ score+=5; tags.push({t:'合日支 · 人和',c:'good'}); relationNote='流年与日支相合，人际与感情较易得助。'; }
   if(CHONG[BRANCHES[ch.dayBranch]]===BRANCHES[br]){ score-=6; tags.push({t:'冲日支 · 变动',c:'bad'}); relationNote='流年冲动日支，环境、居所或关系易有变动，宜稳中求进。'; }
-  if(HAI[BRANCHES[ch.dayBranch]]===BRANCHES[br]){ score-=2; tags.push({t:'害日支 · 提防',c:'bad'}); }
+  if(HAI[BRANCHES[ch.dayBranch]]===BRANCHES[br]){ score-=2; tags.push({t:'害日支 · 提防',c:'bad'}); relationNote=relationNote||'流年与日支相害，人际沟通易生误会，重要约定宜落字为凭。'; }
   score = Math.max(22, Math.min(95, Math.round(score)));
 
-  const favHit = ch.fav.includes(stemEl) || ch.fav.includes(brEl);
-  const favAll = ch.fav.includes(stemEl) && ch.fav.includes(brEl);
+  const favHit = stemGood || brGood;
+  const favAll = stemGood && brGood;
+  const badAll = stemBad && brBad;
   let tail;
   if(score>=66) tail = favAll ? '流年干支皆落喜用，整体顺势，是可主动把握的一年。' : '流年带喜用之气，机会多于阻碍，值得积极争取。';
   else if(score>=50) tail = favHit ? '喜用略占上风，平稳中带有小进展，守正即可。' : '吉凶参半，宜按部就班，少做冒险决定。';
   else if(score>=38) tail = '流年忌神偏重，起伏较多，宜收敛锋芒、预留余地。';
   else tail = '流年压力较集中，是沉淀与调整的一年，守住健康与现金流为先。';
 
-  let text = gt.theme + (relationNote||'') + tail;
   gt.chips.forEach(c=>tags.push({t:c,c:''}));
   if(favAll) tags.push({t:'喜用双全',c:'good'});
-  else if(ch.unfav.includes(stemEl) && ch.unfav.includes(brEl)) tags.push({t:'忌神偏旺',c:'bad'});
+  else if(badAll) tags.push({t:'忌神偏旺',c:'bad'});
+  if(stemGood) tags.push({t:'天干喜用',c:'good'});
+  if(brGood) tags.push({t:'地支喜用',c:'good'});
 
-  return {year:targetYear, idx, gz:STEMS[st]+BRANCHES[br], zodiac:ZODIAC[br], stem:st, branch:br, god, score, level:levelOf(score), tags, text, age, dayun:dy, isNow: targetYear===currentYear};
+  const stemLine = '年干为'+STEMS[st]+stemEl+'，对日主是「'+god+'」：'+gt.theme+(stemGood?' 天干落在喜用，外在机会、贵人或平台助力较明显。':stemBad?' 天干落在忌神，外部压力与消耗偏多，行事宜稳。':' 天干力量中性，吉凶更取决于具体选择。');
+  const brLine = '年支为'+BRANCHES[br]+brEl+'（属'+ZODIAC[br]+'）'+(brGood?'，落在喜用，环境与资源较容易配合你的节奏。':brBad?'，落在忌神，环境变化或琐事牵制较多，需留出缓冲。':'，五行力量中性，重点看与原局的合冲。')+(relationNote?' '+relationNote:'');
+  const dyLine = dy ? '当前行「'+dy.name+'」大运（'+dy.god+'），'+((ch.fav.includes(STEM_EL[dy.stem])||ch.fav.includes(BRANCH_EL[dy.branch]))?'大运整体能给你托底，流年若有波动也较容易化解。':'大运本身需要稳守，叠加流年时更要控制节奏，不宜同时铺太多新摊子。') : (age<ch.startAge?'尚未进入首步大运，早年更多受家庭环境与学习氛围影响。':'已走完所列大运，流年影响更直接，重点看原局喜忌与日支合冲。');
+  const domain = {
+    '比肩':'人际合作机会增多，适合团队项目与经验互助；财务上避免冲动消费与朋友间借贷。',
+    '劫财':'竞争与社交都旺，适合主动争取资源，但合伙、投资、借贷要先定规则。',
+    '食神':'才华与表达运佳，适合学习新技能、做内容、经营兴趣；身心放松之余别丢了主线。',
+    '伤官':'创意与突破力强，适合优化流程、提出新方案；与上级长辈沟通时注意措辞。',
+    '偏财':'副业、机会型收入与人脉资源活跃，可多接触新渠道，但要设好止损与预算。',
+    '正财':'收入与积累趋向稳定，适合做好本职、储蓄与长期规划；感情也更容易谈到现实承诺。',
+    '七杀':'责任与挑战并来，适合接硬任务、证明能力；注意压力管理，别把急躁带进关系里。',
+    '正官':'事业名分、考核晋升或证书机会较多，适合在规则内争取位置；也要防止过度绷紧。',
+    '偏印':'适合进修、研究、独处充电与冷门技能；思虑多时先行动一小步，别困在推演里。',
+    '正印':'学习、考试、置产、长辈贵人之类的事较顺；接受帮助的同时，也要把资源落成行动。'
+  }[god];
+  const paras = [
+    gt.theme + (relationNote?relationNote:'') + tail,
+    stemLine + '。' + brLine + '。',
+    dyLine + '。',
+    '具体提醒：' + domain
+  ];
+  const text = paras.join('');
+
+  return {year:targetYear, idx, gz:STEMS[st]+BRANCHES[br], zodiac:ZODIAC[br], stem:st, branch:br, god, score, level:levelOf(score), tags, text, paras, age, dayun:dy, isNow: targetYear===currentYear, stemGood, brGood};
 }
 function adviceCards(ch){
-  const mainFav = ch.fav[0];
   const weakEls = EL_ORDER.filter(e=>ch.elScore[e] === Math.min(...EL_ORDER.map(x=>ch.elScore[x])));
   const weak = weakEls[0];
   const isMale = ch.gender==='男';
-  const career = '事业上宜借' + ch.fav.map(e=>EL_INFO[e].ind.split('、').slice(0,2).join('、')).join('；或') + '等' + ch.fav.join('、') + '属性方向发力。' + (ch.strong?'你主见强，适合独当一面或带团队，但要学会听取不同意见。':'你心思细、善协调，适合在团队与平台中借力成长，不必事事硬扛。');
-  const wealth = (ch.strong?'身强能任财，可主动开拓收入来源，但比劫旺时防合伙纠纷与冲动消费。':'身弱财旺时易为钱所累，适合稳健储蓄、量入为出，避免高杠杆与替人担保。') + '偏财之年可尝试副业与机会型收入，正财之年宜深耕本职、做长期规划。';
-  const love = '夫妻宫坐' + BRANCHES[ch.dayBranch] + '（' + BRANCH_EL[ch.dayBranch] + '），感情中看重' + {木:'成长与陪伴',火:'热情与表达',土:'踏实与承诺',金:'原则与尊重',水:'理解与空间'}[BRANCH_EL[ch.dayBranch]] + '。' + (isMale?'男命以财星为妻星，逢正财、偏财之年感情机缘较旺。':'女命以官杀为夫星，逢正官、七杀之年感情议题较多。') + (ch.strong?'关系里你偏主动，记得多给对方表达的空间。':'关系里你较敏感，有想法宜直接说出，避免内耗。');
-  const health = '五行' + weakEls.join('、') + '偏弱，日常要留意' + EL_INFO[weak].organ + '的保养；行运逢' + ch.unfav.join('、') + '旺时更需规律作息。' + {木:'多舒展筋骨、疏解情绪，少熬夜。',火:'注意心血管与睡眠，劳逸结合。',土:'饮食有节，养护脾胃，忌思虑过度。',金:'多进行有氧运动，注意呼吸系统与皮肤。',水:'注意保暖与休息，避免过度透支精力。'}[weak];
+  const stats=dayGodStats(ch);
+  const top=stats.sorted[0][0];
+  const gp=GOD_PERSONA[top];
+  const career = '从喜用五行看，事业上宜借' + ch.fav.map(e=>EL_INFO[e].ind.split('、').slice(0,2).join('、')).join('；或') + '等方向发力。' + (ch.strong?'你主见强，适合独当一面或带团队，但要学会听取不同意见，把个人能力变成团队能力。':'你心思细、善协调，适合在团队与平台中借力成长，不必事事硬扛。') + '十神中「'+top+'」较突出，'+gp.strength+'；发展阶段上，前十年重在打基础，中年后逐步从“做事”转向“带人、定方向”。';
+  const wealth = (ch.strong?'身强能任财，可主动开拓收入来源，但比劫旺时防合伙纠纷与冲动消费。':'身弱财旺时易为钱所累，适合稳健储蓄、量入为出，避免高杠杆与替人担保。') + '偏财之年可尝试副业与机会型收入，正财之年宜深耕本职、做长期规划。建议把收入分成生活、储蓄、成长三份，先保证现金流安全，再谈扩张。';
+  const love = '夫妻宫坐' + BRANCHES[ch.dayBranch] + '（' + BRANCH_EL[ch.dayBranch] + '），感情中看重' + {木:'成长与陪伴',火:'热情与表达',土:'踏实与承诺',金:'原则与尊重',水:'理解与空间'}[BRANCH_EL[ch.dayBranch]] + '。' + (isMale?'男命以财星为妻星，逢正财、偏财之年感情机缘较旺。':'女命以官杀为夫星，逢正官、七杀之年感情议题较多。') + (ch.strong?'关系里你偏主动，记得多给对方表达的空间，别把“为你好”变成替对方决定。':'关系里你较敏感，有想法宜直接说出，避免反复猜测和内耗。') + '稳定关系重在日常沟通与共同规划，遇到冲日支之年更要少翻旧账。';
+  const health = '五行' + weakEls.join('、') + '偏弱，日常要留意' + EL_INFO[weak].organ + '的保养；行运逢' + ch.unfav.join('、') + '旺时更需规律作息。' + {木:'多舒展筋骨、疏解情绪，少熬夜。',火:'注意心血管与睡眠，劳逸结合。',土:'饮食有节，养护脾胃，忌思虑过度。',金:'多进行有氧运动，注意呼吸系统与皮肤。',水:'注意保暖与休息，避免过度透支精力。'}[weak] + '压力大的年份，体检和休息不要拖。';
+  const study = '学习与成长上，你天生对' + (ch.fav[0]==='木'?'人文、策划与成长类':ch.fav[0]==='火'?'表达、传播与创意类':ch.fav[0]==='土'?'管理、落地与整合类':ch.fav[0]==='金'?'规则、技术与执行类':'思考、研究与流动类') + '内容更容易吸收。印星与食伤配合时，适合系统考证、写作输出或做个人项目。与其同时学很多，不如选一个主题持续输出三个月，再用作品检验。';
+  const social = '人际与贵人方面，你的「'+top+'」特质会吸引' + (top==='比肩'||top==='劫财'?'同辈与合作伙伴':top==='正印'||top==='偏印'?'长辈、老师与专业前辈':top==='正官'||top==='七杀'?'上级、客户与规则型贵':top==='正财'||top==='偏财'?'务实资源型伙伴与客户':'欣赏你才华的人') + '。关系维护不靠频繁应酬，而靠靠谱与边界：答应的事做到，做不到的事早说。重要合作先小人后君子，把分工和分配写清楚。';
   return [
     {key:'事业',ico:'业',color:'#a8322a',text:career},
     {key:'财运',ico:'财',color:'#b5853a',text:wealth},
     {key:'感情',ico:'缘',color:'#2e6b5e',text:love},
-    {key:'健康',ico:'养',color:'#3f5f86',text:health}
+    {key:'健康',ico:'养',color:'#3f5f86',text:health},
+    {key:'学业成长',ico:'学',color:'#7a5a2f',text:study},
+    {key:'人际贵人',ico:'人',color:'#5b4a7a',text:social}
   ];
 }
+function dayunText(ch,d){
+  const ste=STEM_EL[d.stem], bre=BRANCH_EL[d.branch];
+  const stemGood=ch.fav.includes(ste), stemBad=ch.unfav.includes(ste);
+  const branchGood=ch.fav.includes(bre), branchBad=ch.unfav.includes(bre);
+  const gt=GOD_TRAITS[d.god];
+  const parts=[];
+  parts.push('天干'+STEMS[d.stem]+ste+(stemGood?'为喜用':stemBad?'为忌神':'力量中性')+'，地支'+BRANCHES[d.branch]+bre+(branchGood?'为喜用':branchBad?'为忌神':'力量中性')+'，十神走「'+d.god+'」。'+gt.theme);
+  if(d.score>=66) parts.push('这十年整体气势较顺，适合主动布局、扩大能力与资源，但仍要防顺境中松懈。');
+  else if(d.score>=50) parts.push('这十年平稳中带有机会，适合按计划积累，重要选择看准节奏再动。');
+  else if(d.score>=38) parts.push('这十年起伏较多，适合稳守基本盘、修补短板，不宜过度扩张。');
+  else parts.push('这十年压力与调整较多，重点在保重身心、守住现金流与核心关系，蓄力等待转机。');
+  parts.push('建议方向：'+(stemGood||branchGood? '多向'+ch.fav.join('、')+'属性行业与城市发展，借助贵人与学习提升。':'先巩固'+ch.fav.join('、')+'所代表的能力与生活习惯，少做高杠杆决定。'));
+  return parts.join('');
+}
+function hexPair(n){
+  const h=HEX[n];
+  if(h.full.includes('为')) return [h.name,h.name];
+  return [NATURE2TRI[h.full[0]]||'乾', NATURE2TRI[h.full[1]]||'乾'];
+}
+function trigramRelation(up,lo){
+  const ue=TRIGRAMS[up].el, le=TRIGRAMS[lo].el;
+  if(ue===le) return '上下同气，内外呼应，力量较集中';
+  if(GEN[le]===ue) return '下卦生上卦，根基向上助推，内部力量支持外部结果';
+  if(GEN[ue]===le) return '上卦生下卦，外部资源回流内部，容易得到环境滋养';
+  if(CTRL[le]===ue) return '下卦克上卦，内部力量向外突破，成事需主动争取';
+  return '上卦克下卦，外部压力约束内部，宜守正待时、减少硬碰';
+}
+function hexDetailHTML(n, stage){
+  const h=HEX[n];
+  const pair=hexPair(n);
+  const up=pair[0], lo=pair[1];
+  const u=TRIGRAMS[up], l=TRIGRAMS[lo];
+  const stageLead={
+    '主卦':'主卦代表先天根基、当下状态与事情的起点。',
+    '互卦':'互卦由主卦中间四爻交织而成，代表事情发展的中间过程、内在动力与隐藏因素。',
+    '变卦':'变卦是动爻变化后的趋向，代表事情往后演变的方向与可能结果。'
+  }[stage] || '';
+  return '<div class="hex-detail">' +
+    '<h4>'+stage+' · '+h.full+'（第'+h.n+'卦）</h4>' +
+    '<p>'+stageLead+'上卦为'+up+'（'+u.nature+'，属'+u.el+'，主'+u.attr+'），下卦为'+lo+'（'+l.nature+'，属'+l.el+'，主'+l.attr+'）；'+trigramRelation(up,lo)+'。</p>' +
+    '<p><b>卦辞：</b>「'+h.ci+'」<b>象意：</b>'+h.xiang+'</p>' +
+  '</div>';
+}
 
-/* ============ 渲染 ============ */
+/* ============ 渲染 ============ *//* ============ 渲染 ============ */
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -872,8 +1150,14 @@ function linesHTML(lines, moving){
 }
 function pillarHTML(p, ch){
   const stemGod = p.day ? '日主' : tenGod(ch.dayStem, p.stem);
-  const brMain = HIDDEN[BRANCHES[p.branch]][0];
   const sEl=STEM_EL[p.stem], bEl=BRANCH_EL[p.branch];
+  const hidden = HIDDEN[BRANCHES[p.branch]].map((h,i)=>{
+    const si = STEMS.indexOf(h);
+    const god = tenGod(ch.dayStem, si);
+    const w = i===0?'本气':i===1?'中气':'余气';
+    return '<span class="hid"><b class="ch-'+STEM_EL[si]+'">'+h+'</b>'+god+'<small>'+w+'</small></span>';
+  }).join('');
+  const nayin = NAYIN[Math.floor(p.idx/2)];
   return '<div class="pillar' + (p.day?' day':'') + '">' +
     (p.day?'<span class="day-badge">日主</span>':'') +
     '<div class="lab">' + p.label + '</div>' +
@@ -882,6 +1166,8 @@ function pillarHTML(p, ch){
       '<span class="ch ch-' + bEl + '">' + BRANCHES[p.branch] + '</span>' +
     '</div>' +
     '<span class="tag">' + stemGod + ' · ' + BRANCHES[p.branch] + ZODIAC[p.branch] + '</span>' +
+    '<div class="hid-list">'+hidden+'</div>' +
+    '<div class="nayin">纳音 '+nayin+'</div>' +
   '</div>';
 }
 function hexCardHTML(label, n, opts){
@@ -945,6 +1231,8 @@ function renderPan(ch, years){
   const nowYear = new Date().getFullYear();
   const rows = [];
   for(let y=nowYear-years+1; y<=nowYear; y++){ rows.push(yearAnalysis(ch, y, y, nowYear)); }
+  const futureRows = [];
+  for(let y=nowYear+1; y<=nowYear+3; y++){ futureRows.push(yearAnalysis(ch, y, y, nowYear)); }
 
   // 五行条
   const totalEl = EL_ORDER.reduce((s,e)=>s+ch.elScore[e],0);
@@ -953,7 +1241,13 @@ function renderPan(ch, years){
     return '<div class="el-row"><span class="name ch-'+e+'">'+e+'</span><div class="el-track"><div class="el-fill f-'+e+'" data-w="'+pct+'"></div></div><span class="pct">'+pct+'%</span></div>';
   }).join('');
 
-  const personality = personalityText(ch).map(p=>'<p style="margin:0 0 8px;color:var(--ink2);font-size:14.5px">'+p+'</p>').join('');
+  const personality = personalityText(ch).map(p=>'<p class="para">'+p+'</p>').join('');
+  const plists = personalityLists(ch);
+  const plistHTML = '<div class="note-list">' +
+    '<div class="note-box"><h4>天生优势</h4><ul>'+plists.strengths.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>' +
+    '<div class="note-box"><h4>容易忽略的盲点</h4><ul>'+plists.blindspots.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>' +
+    '<div class="note-box"><h4>成长建议</h4><ul>'+plists.growth.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>' +
+  '</div>';
   const advices = adviceCards(ch).map(a=>'<div class="adv"><div class="ico" style="background:'+a.color+'">'+a.ico+'</div><h4>'+a.key+'</h4><p>'+a.text+'</p></div>').join('');
 
   const dyNow = ch.dayun.find(d=>{
@@ -964,41 +1258,70 @@ function renderPan(ch, years){
     const cls = d.score>=66?'p-吉':d.score>=50?'p-平顺':d.score>=38?'p-起伏':'p-低谷';
     return '<div class="dy'+(d===dyNow?' now':'')+'"><div class="age">'+d.startAge+'–'+d.endAge+'岁</div><div class="gz">'+d.name+'</div><div class="tg">'+d.god+'</div><span class="sc '+cls+'">'+d.score+'分</span></div>';
   }).join('');
+  const dyListHTML = ch.dayun.map(d=>{
+    const cls = d.score>=66?'p-吉':d.score>=50?'p-平顺':d.score>=38?'p-起伏':'p-低谷';
+    return '<div class="dy-item'+(d===dyNow?' now':'')+'">' +
+      '<div class="dy-meta"><span class="dy-age">'+d.startAge+'–'+d.endAge+'岁'+(d===dyNow?' · 当前':'')+'</span><span class="dy-gz">'+d.name+'</span><span class="dy-god">'+d.god+' <span class="pill '+cls+'">'+d.score+'分</span></span></div>' +
+      '<p>'+dayunText(ch,d)+'</p>' +
+    '</div>';
+  }).join('');
 
   const yHTML = rows.map(r=>{
     const pc = 'p-'+r.level;
     const chips = r.tags.map(t=>'<span class="chip '+(t.c||'')+'">'+t.t+'</span>').join('');
+    const paras = (r.paras||[r.text]).map(p=>'<p>'+p+'</p>').join('');
     return '<article class="year'+(r.isNow?' now':'')+'">' +
       '<div class="year-top"><div class="y">'+r.year+'<small>'+r.age+'岁'+(r.isNow?' · 今年':'')+'</small></div><span class="pill '+pc+'">'+r.level+'</span></div>' +
       '<div class="year-top"><span class="gz">'+r.gz+'年 · 属'+r.zodiac+' · '+r.god+'</span></div>' +
       '<div class="score-line"><div class="score-track"><div class="score-fill" style="width:'+r.score+'%"></div></div><span class="score-num">'+r.score+'分</span></div>' +
-      '<p>'+r.text+'</p>' +
+      paras +
       '<div class="chips">'+chips+'</div>' +
     '</article>';
+  }).join('');
+  const futureHTML = futureRows.map(r=>{
+    const pc='p-'+r.level;
+    return '<div class="future">' +
+      '<div class="f-top"><span class="f-year">'+r.year+'<small style="font-family:var(--sans);font-size:11px;color:var(--ink3);font-weight:400;margin-left:5px">'+r.age+'岁</small></span><span class="pill '+pc+'">'+r.level+'</span></div>' +
+      '<div class="f-gz">'+r.gz+'年 · '+r.god+' · '+r.score+'分</div>' +
+      '<p>'+r.paras[0]+'</p><p>'+r.paras[3]+'</p>' +
+    '</div>';
   }).join('');
 
   const hx = ch.hex;
   const favNames = ch.fav.map(e=>'<span>喜 '+e+'</span>').join('') + ch.unfav.map(e=>'<span class="bad">忌 '+e+'</span>').join('');
   const quoteLine = HEX[hx.n].ci;
+  const pat = patternOf(ch);
+  const seasonMeta = BRANCH_SEASON[BRANCHES[ch.monthBranch]];
   const html =
   '<div class="res-head"><h3>命盘解读 · '+esc(name)+'</h3><button class="btn-ghost" id="againPan" type="button">重新测算</button></div>' +
   '<div class="stack">' +
 
   '<section class="card reveal"><h3 class="sec-title">命主信息</h3>' +
     '<p style="margin:0;font-size:14.5px;color:var(--ink2)">'+esc(name)+' · '+ch.gender+' · 公历 '+dateStr+'（'+shichen+'）'+(place?' · 生于'+esc(place):'')+'</p>' +
-    '<div class="kv"><span>生肖'+ZODIAC[ch.yearBranch]+'</span><span>日主'+STEMS[ch.dayStem]+ch.dayEl+'</span><span>'+(ch.strong?'身强':'身弱')+'</span><span>本命卦 '+hx.hex.full+'</span></div>' +
+    '<div class="kv"><span>生肖'+ZODIAC[ch.yearBranch]+'</span><span>日主'+STEMS[ch.dayStem]+ch.dayEl+'</span><span>'+(ch.strong?'身强':'身弱')+'</span><span>格局 '+pat.name+'</span><span>本命卦 '+hx.hex.full+'</span><span>月令 '+BRANCHES[ch.monthBranch]+'月 · '+seasonMeta[0]+'季</span></div>' +
+    '<p class="sec-sub" style="margin:14px 0 0">命盘以出生当天的节气、干支与时辰排出。日主代表你自己，月令决定整体气候，四柱与藏干共同构成你的先天禀赋。以下解读按“命局 → 性格 → 卦象 → 大运 → 流年 → 建议”逐层展开。</p>' +
   '</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">四柱八字</h3><div class="pillars">'+ch.pillars.map(p=>pillarHTML(p,ch)).join('')+'</div>' +
-    '<p class="sec-sub" style="margin:14px 0 0">年柱看根基，月柱看成长与事业，日柱看自身与伴侣，时柱看晚景与志向；日柱天干即“日主”，代表你自己。</p>' +
+    '<p class="sec-sub" style="margin:14px 0 0">年柱看根基与家庭，月柱看成长环境与事业起点，日柱看自身与伴侣，时柱看晚景与志向；日柱天干即“日主”，代表你自己。每柱下方列出地支藏干及其十神，以及该柱纳音，方便看清命局层次。</p>' +
+    '<div class="note-list" style="grid-template-columns:1fr">' +
+      '<div class="note-box"><h4>四柱关系速览</h4><ul>' +
+        '<li><b>年柱 '+pillarName(ch.pillars[0].idx)+'：</b>祖辈与早年环境，代表你成长的最初土壤。</li>' +
+        '<li><b>月柱 '+pillarName(ch.pillars[1].idx)+'：</b>父母、兄弟姐妹、事业平台与青年阶段，月令更是全局气候的定盘星。</li>' +
+        '<li><b>日柱 '+pillarName(ch.pillars[2].idx)+'：</b>日主为本人的核心气质，日支为夫妻宫，反映亲密关系与内在需求。</li>' +
+        '<li><b>时柱 '+pillarName(ch.pillars[3].idx)+'：</b>子女、下属、晚年与人生最终想抵达的方向。</li>' +
+      '</ul></div>' +
+    '</div>' +
   '</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">五行与喜用</h3>' +
     '<div class="two-col"><div><div class="el-bars">'+elBars+'</div></div>' +
-    '<div class="judge-box"><h4>'+(ch.strong?'日主偏强 · 喜泄耗':'日主偏弱 · 喜生扶')+'</h4><p>综合月令与四柱，你的命局以'+ch.fav[0]+'为第一喜用，其次为'+ch.fav.slice(1).join('、')+'。行运逢喜用五行，做事更顺、贵人多助；逢忌神过旺，则易感到压力与消耗。</p><div class="kv">'+favNames+'</div></div></div>' +
+    '<div class="judge-box"><h4>'+(ch.strong?'日主偏强 · 喜泄耗':'日主偏弱 · 喜生扶')+'</h4><p>综合月令与四柱，你的命局以'+ch.fav[0]+'为第一喜用，其次为'+ch.fav.slice(1).join('、')+'。行运逢喜用五行，做事更顺、贵人多助；逢忌神过旺，则易感到压力与消耗。</p><p style="margin-top:8px">你生于'+BRANCHES[ch.monthBranch]+'月（'+seasonMeta[0]+'季，月令属'+seasonMeta[1]+'），日主'+ch.dayEl+'在月令中处「'+seasonState(ch.dayEl,ch.monthBranch)+'」位。'+(ch.strong?'日主有根气，做事有底气，重点是把力量用在正确方向，避免过刚。':'日主需要滋养，选对平台、伙伴与节奏，比单打独斗更重要。')+'</p><div class="kv">'+favNames+'</div></div></div>' +
+    '<h4 style="margin:20px 0 4px;font-family:var(--serif);font-size:16px;letter-spacing:1px">五行角色与调养</h4>' +
+    elementTableHTML(ch) +
   '</section>' +
 
-  '<section class="card reveal"><h3 class="sec-title">性格与命格</h3>'+personality+'</section>' +
+  '<section class="card reveal"><h3 class="sec-title">性格与命格</h3>'+personality+plistHTML+'</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">本命卦 · 梅花先天</h3>' +
     '<p class="sec-sub">以出生节气月、日、时起卦，动在第'+hx.moving+'爻；体卦为'+hx.ti+'（'+hx.tiEl+'），用卦为'+hx.yong+'（'+hx.yongEl+'）。</p>' +
@@ -1008,20 +1331,36 @@ function renderPan(ch, years){
       hexCardHTML('变卦 · 趋势', hx.mutN, null) +
     '</div>' +
     '<div class="hex-note"><b>'+hx.relation+'：</b>'+hx.conclusion+'主卦「'+hx.hex.full+'」提示：'+hx.hex.xiang+'走向变卦「'+hx.mut.full+'」，则提醒你：'+hx.mut.xiang+'</div>' +
+    '<div class="hex-stage">' +
+      hexDetailHTML(hx.n,'主卦') +
+      hexDetailHTML(hx.muN,'互卦') +
+      hexDetailHTML(hx.mutN,'变卦') +
+      '<div class="hex-detail"><h4>动爻与人生启示</h4><p>本命卦动在第'+hx.moving+'爻。'+POSITION_MEANING[hx.moving-1]+'</p><p>体卦代表你自己，用卦代表外部环境与所面对的事。'+hx.relation+'说明你一生的核心课题是：'+hx.conclusion+'把主卦的先天特质、互卦的过程考验与变卦的趋势方向合起来看，人生不是一条直线，而是在不同阶段调整姿态、顺势而为。</p></div>' +
+    '</div>' +
   '</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">大运走势</h3>' +
     '<p class="sec-sub">'+(ch.forward?'阳男阴女顺行':'阴男阳女逆行')+'，约'+ch.startAge+'岁起运，每十年一运。'+(dyNow?'当前正行「'+dyNow.name+'」大运（'+dyNow.startAge+'–'+dyNow.endAge+'岁）。':'')+'</p>' +
     '<div class="dayun-scroll">'+dyHTML+'</div>' +
+    (dyNow?'<div class="judge-box" style="margin-top:10px"><h4>当前大运 · '+dyNow.name+'（'+dyNow.god+'）</h4><p>'+dayunText(ch,dyNow)+'</p></div>':'') +
+    '<div class="dayun-list">'+dyListHTML+'</div>' +
   '</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">流年回溯 · 过去'+rows.length+'年</h3>' +
-    '<p class="sec-sub">分数综合流年五行喜忌、十神与日支合冲，回望这些年的顺逆节奏。</p>' +
+    '<p class="sec-sub">分数综合流年五行喜忌、十神与日支合冲，回望这些年的顺逆节奏。每一年从整体气场、干支互动、大运托底与具体提醒四个层面展开。</p>' +
     '<div class="chart-box">'+chartSVG(rows)+'</div>' +
     '<div class="years" style="margin-top:16px">'+yHTML+'</div>' +
+    '<h4 style="margin:22px 0 4px;font-family:var(--serif);font-size:16px;letter-spacing:1px">未来三年参考</h4>' +
+    '<p class="sec-sub" style="margin:0">延续同一套喜忌与合冲逻辑，提前看趋势、留余地，具体仍以现实选择为准。</p>' +
+    '<div class="future-grid">'+futureHTML+'</div>' +
   '</section>' +
 
   '<section class="card reveal"><h3 class="sec-title">人生建议</h3><div class="advice-grid">'+advices+'</div></section>' +
+
+  '<section class="card reveal"><h3 class="sec-title">开运与调养</h3>' +
+    '<p class="sec-sub">以下按喜用五行给出生活化建议，重在顺势微调，不必迷信或过度消费。</p>' +
+    luckyHTML(ch) +
+  '</section>' +
 
   '<div class="quote reveal"><p>「'+quoteLine+'」</p><small>—— '+hx.hex.full+' · 卦辞</small></div>' +
   '<p class="disclaimer">命理推演是传统文化的一种观察视角，重在自省与启发，不构成医疗、投资、法律等专业建议。人生的方向，始终握在你自己手中。</p>' +
@@ -1091,6 +1430,33 @@ const TOPIC_LINE = {
   '健康':'身心上，规律作息就是最好的调养；若已有不适，请及时就医，卦象只作提醒。',
   '抉择':'面对去留，先问自己最在意什么；答案往往不在外面，而在你愿意承担哪一份代价。'
 };
+const TOPIC_DETAIL = {
+  '事业':{
+    now:'事业卦象重点看方向、节奏与人际配合。先分清哪些是你能控制的（能力、交付、沟通），哪些是环境决定的（组织调整、市场变化），把精力放在可控部分。',
+    action:'近期适合做三件事：补齐手头项目的关键短板；主动向上级或合作方同步进度；给自己设一个可量化的阶段目标。若考虑跳槽或转型，先小范围试水，再决定是否全力投入。',
+    watch:'留意口头承诺与职责边界，重要分工尽量留下记录；遇到阻力时别急着硬碰，先判断是时机未到还是方向不对。'
+  },
+  '财运':{
+    now:'财运卦象不只看“有没有钱”，更看现金流与决策节奏。正财来自稳定付出，偏财来自机会与信息差，两者要用不同心态对待。',
+    action:'先把固定支出、应急金和可投资金额分开；对不了解的高收益项目保持距离；若有人邀你合伙或借钱，先评估最坏结果是否能承受。',
+    watch:'避免情绪化消费、追涨杀跌与替人担保。卦象偏吉时可积极开拓收入，但仍要设好预算与止损；卦象偏谨慎时以守财和清债为先。'
+  },
+  '感情':{
+    now:'感情卦象反映的是当下的互动模式与彼此需求。先看自己在关系里真正在意什么，再看对方是否有能力、有意愿回应。',
+    action:'适合把模糊的期待说具体：需要陪伴、需要承诺、需要空间，分别说清楚；单身者可多参加与兴趣相关的社交，不必为了脱单勉强自己。',
+    watch:'少用猜测代替沟通，少翻旧账；冲日支或卦象偏动时，关系容易因作息、距离、家庭意见起波动，先稳住情绪再谈事情。'
+  },
+  '健康':{
+    now:'身心状态与作息、情绪和压力高度相关。卦象只能作为提醒，不能替代医生诊断；若已有持续不适，请及时就医。',
+    action:'先把睡眠、饮食和运动三件基础事做好：固定入睡时间，三餐规律，每周安排两三次能微微出汗的运动；同时给情绪找一个出口。',
+    watch:'留意自己最容易透支的环节：熬夜、久坐、思虑过度或饮食不节。卦象偏弱时减少高强度消耗，必要时主动减负。'
+  },
+  '抉择':{
+    now:'抉择卦象不是替你拍板，而是帮你把问题看清：每个选项背后都有代价与收益，关键是哪一个代价你愿意承担。',
+    action:'把两个选项分别写下“最坏结果”和“三年后的样子”；再问自己：如果没有人评价，我更想选哪一个？最后为选择设一个可回头的节点。',
+    watch:'避免在情绪最高或最低时做决定，也不要把决定权全部交给别人。给自己一个冷静期，信息补齐后再落子。'
+  }
+};
 $('#goAsk').addEventListener('click', e=>{
   const msg = $('#askMsg');
   msg.classList.remove('show');
@@ -1114,10 +1480,26 @@ $('#goAsk').addEventListener('click', e=>{
   const topic = $('#topic').value;
   const q = $('#question').value.trim();
   const adv = ASK_ADVICE[hx.level];
+  const td = TOPIC_DETAIL[topic] || TOPIC_DETAIL['抉择'];
+  const curBr = monthContext(now).br;
+  const tiState = seasonState(hx.tiEl, curBr);
+  const yongState = seasonState(hx.yongEl, curBr);
+  const upT = TRIGRAMS[upperName], loT = TRIGRAMS[lowerName];
+  const numSum = upT.num + loT.num + hx.moving;
+  const timing = '本卦上下卦数加动爻数合计 '+numSum+'。传统梅花易数常以卦数、动爻与体用旺衰参看应期：体卦'+hx.ti+'属'+hx.tiEl+'，当令处「'+tiState+'」；用卦'+hx.yong+'属'+hx.yongEl+'，当令处「'+yongState+'」。' +
+    ((tiState==='旺'||tiState==='相') ? '体卦得时，事情推进相对快，短期可关注 '+Math.max(3,Math.min(15,Math.round(numSum/2)))+' 天到 '+hx.moving+' 周内的变化节点。' : (tiState==='休'||tiState==='囚'?'体卦气势偏弱，事情需要多些耐心，可把观察周期放到 '+hx.moving+' 周到 '+Math.max(2,Math.round(numSum/6))+' 个月。':(tiState==='死'?'体卦当下受制，宜先养精蓄锐，重要决定可观察 '+hx.moving+' 周到 '+Math.max(2,Math.round(numSum/6))+' 个月，等条件转好再动。':'体卦气势偏弱，事情需要多些耐心，可把观察周期放到 '+hx.moving+' 周到 '+Math.max(2,Math.round(numSum/6))+' 个月。'))) +
+    '数字只作节奏参考，不是绝对日期。';
+  const steps = [
+    '先确认目标：把「'+(q||topic)+'」拆成一件本周能完成的小事，先做可控的部分。',
+    '按体用提示调整姿态：'+hx.conclusion,
+    '结合动爻：'+POSITION_MEANING[hx.moving-1],
+    '给自己设复盘点：'+(hx.level==='大吉'||hx.level==='吉'?'一周后检查进展，顺则加码，不顺则及时调整方法。':'两周后复盘一次，若阻力持续，先收缩战线再寻时机。')
+  ];
 
   const html =
+  '<div class="stack">' +
   '<section class="card">' +
-    '<h3 class="sec-title">卦象</h3>' +
+    '<h3 class="sec-title">卦象总览</h3>' +
     (q?'<p class="sec-sub">所问：「'+esc(q)+'」 · 类别：'+topic+'</p>':'<p class="sec-sub">所问类别：'+topic+' · 以数 '+seed+' 起卦，动在第'+hx.moving+'爻</p>') +
     '<div class="hex-grid">' +
       hexCardHTML('主卦 · 当下', hx.n, {lines:hx.lines, moving:hx.moving}) +
@@ -1126,13 +1508,38 @@ $('#goAsk').addEventListener('click', e=>{
     '</div>' +
     '<div class="verdict">' +
       '<h4>' + hx.relation + ' · ' + hx.level + '</h4>' +
-      '<p><b>体用：</b>体卦为'+hx.ti+'（'+hx.tiEl+'），用卦为'+hx.yong+'（'+hx.yongEl+'）。'+hx.conclusion+'</p>' +
+      '<p><b>体用：</b>体卦为'+hx.ti+'（属'+hx.tiEl+'），用卦为'+hx.yong+'（属'+hx.yongEl+'）。'+hx.conclusion+'</p>' +
+      '<p><b>旺衰：</b>按当下月令（'+BRANCHES[curBr]+'月）看，体卦'+hx.tiEl+'处「'+tiState+'」，用卦'+hx.yongEl+'处「'+yongState+'」。'+(tiState==='旺'||tiState==='相'?'体卦得时得力，你在这件事上底气较足。':'体卦当下气势偏弱，宜多借力、少硬撑。')+'</p>' +
       '<p><b>断语：</b>' + adv.line + '</p>' +
-      '<p><b>象意：</b>主卦「'+hx.hex.full+'」——'+hx.hex.xiang+' 变卦「'+hx.mut.full+'」——'+hx.mut.xiang+'</p>' +
+      '<p><b>象意：</b>主卦「'+hx.hex.full+'」代表当下的起点与处境：'+hx.hex.xiang+' 互卦「'+hx.mu.full+'」代表过程中的内情与变数：'+hx.mu.xiang+' 变卦「'+hx.mut.full+'」代表往后的趋势：'+hx.mut.xiang+'</p>' +
       '<p><b>' + topic + '：</b>' + TOPIC_LINE[topic] + adv.steps + '</p>' +
     '</div>' +
+  '</section>' +
+
+  '<section class="card">' +
+    '<h3 class="sec-title">卦象结构详解</h3>' +
+    '<p class="sec-sub">主卦定当下，互卦看过程，变卦看趋势；再结合动爻位置，判断事情正处在哪个阶段。</p>' +
+    '<div class="note-list" style="grid-template-columns:1fr">' +
+      '<div class="note-box"><h4>上下卦结构</h4><p style="margin:0;font-size:13.5px;color:var(--ink2);line-height:1.75">上卦为'+upperName+'（'+upT.nature+'，属'+upT.el+'，主'+upT.attr+'），下卦为'+lowerName+'（'+loT.nature+'，属'+loT.el+'，主'+loT.attr+'）。'+trigramRelation(upperName,lowerName)+'。上卦多代表外部环境与结果，下卦多代表自身状态与起点。</p></div>' +
+    '</div>' +
+    '<div class="hex-stage">' +
+      hexDetailHTML(hx.n,'主卦') +
+      hexDetailHTML(hx.muN,'互卦') +
+      hexDetailHTML(hx.mutN,'变卦') +
+      '<div class="hex-detail"><h4>动爻提示 · 第'+hx.moving+'爻</h4><p>'+POSITION_MEANING[hx.moving-1]+'</p><p>动爻是这一卦的“题眼”：它提示事情变化的着力点。结合体用生克看，'+hx.conclusion+'</p></div>' +
+    '</div>' +
+  '</section>' +
+
+  '<section class="card">' +
+    '<h3 class="sec-title">所问详解 · '+topic+'</h3>' +
+    '<p class="para"><b>现状：</b>'+td.now+'</p>' +
+    '<p class="para"><b>建议：</b>'+td.action+'</p>' +
+    '<p class="para"><b>留意：</b>'+td.watch+'</p>' +
+    '<div class="judge-box" style="margin-top:10px"><h4>行动步骤</h4><ol class="steps-list">'+steps.map(x=>'<li>'+x+'</li>').join('')+'</ol></div>' +
+    '<div class="hex-note" style="margin-top:14px"><b>应期参考：</b>'+timing+'</div>' +
     '<p class="disclaimer" style="text-align:left;margin-top:14px">一卦只作参考，重要决定请结合现实情况与专业意见。</p>' +
-  '</section>';
+  '</section>' +
+  '</div>';
   const box = $('#askResult');
   box.innerHTML = html;
   box.classList.add('show');
